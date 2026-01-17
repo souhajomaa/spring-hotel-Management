@@ -1,4 +1,4 @@
-package com.spring.hotel.hotelmanagement;
+package com.spring.hotel.management;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
